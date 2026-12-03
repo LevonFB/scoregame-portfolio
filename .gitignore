@@ -1,0 +1,14 @@
+node_modules/
+coverage/
+dist/
+*.log
+.env
+.env.*
+.dev.vars
+*.sqlite
+*.db
+*.sql.gz
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
